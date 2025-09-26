@@ -1,0 +1,8 @@
+*.pyc
+*.yml
+*.yaml
+*.ini
+*.env
+chrome_langchain_dbk/
+venv/
+.DS_Store
